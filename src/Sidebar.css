@@ -1,23 +1,77 @@
+
 .sidebar {
-  width: 220px;
+  width: 260px;
   height: 100vh;
-  position: fixed;
-  top: 0;
-  left: 0;
-  background-color: #0d6efd;
-  display: flex;
-  flex-direction: column;
+  background: linear-gradient(180deg, #23bb67, #2a3c79);
+  padding: 12px;
+  box-sizing: border-box;
 }
 
-.sidebar a {
+/* Cada bloque del menú */
+.menu-item {
+  margin-bottom: 12px;
+}
+
+/* Botones principales */
+.menu-btn {
+  width: 100%;
+  background: #1e4dff;
+  border: none;
   color: white;
-  padding: 14px 16px;
-  text-decoration: none;
-  font-size: 16px;
+  padding: 12px;
+  font-size: 15px;
+  font-weight: 600;
+  text-align: left;
+  border-radius: 6px;
+  cursor: pointer;
 }
 
-.sidebar a:hover {
-  background-color: #084298;
+.menu-btn:hover {
+  background: #355fff;
+}
+
+/* Submenú */
+.submenu {
+  margin-top: 6px;
+  margin-left: 10px;
+  display: flex;
+  flex-direction: column; 
+  gap: 6px;
+}
+
+/* Botones secundarios */
+.sub-btn {
+  width: 100%;
+  background: #eaeaea;
+  border: none;
+  color: #222;
+  padding: 8px 10px;
+  font-size: 14px;
+  text-align: left;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.sub-btn:hover {
+  background: #d6d6d6;
+}
+
+/* Botón cerrar sesión */
+.logout-btn {
+  width: 100%;
+  margin-top: 20px;
+  background: #ffffff;
+  border: none;
+  color: #0a3cff;
+  padding: 12px;
+  font-size: 15px;
+  font-weight: bold;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.logout-btn:hover {
+  background: #e3e8ff;
 }
 :root {
   --sidebar-width: 230px;
